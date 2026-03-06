@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+  --color-panther-light: #FFB3D9;
+  --color-panther: #FF6FB5;
+  --color-panther-dark: #E6449A;
+  --color-panther-deep: #C21875;
+  --color-pantherbg: #221E1E;
+}
