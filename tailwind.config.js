@@ -1,3 +1,6 @@
 module.exports = {
-  content: ["./**/*.html"]
-}
+  content: ["./**/*.html"],
+  plugins: [
+    require("@tailwindcss/line-clamp")
+  ],
+};
