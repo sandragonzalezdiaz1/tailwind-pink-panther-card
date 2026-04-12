@@ -1,5 +1,6 @@
 @import "tailwindcss";
 
+/* Tema personalizado con colores reutilizables */
 @theme {
   --color-panther-light: #FFB3D9;
   --color-panther: #FF6FB5;
